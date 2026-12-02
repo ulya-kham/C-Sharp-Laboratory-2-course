@@ -32,6 +32,12 @@
 6. В классе Program реализовано главное меню, через которое пользователь может просматривать базу данных, добавлять и удалять записи, выполнять LINQ-запросы, сохранять и повторно загружать данные из Excel. Дополнительно реализованы поиск товара по названию и вывод статистики базы данных. При выходе из программы проверяется наличие несохраненных изменений.
 
 ### Тестирование
+<img width="586" height="296" alt="image" src="https://github.com/user-attachments/assets/bc279bdb-69f5-4cfe-a94e-d9001b3b12ea" />
+<img width="290" height="196" alt="image" src="https://github.com/user-attachments/assets/e61508ea-c494-4432-95f3-239955776c15" />
+<img width="379" height="181" alt="image" src="https://github.com/user-attachments/assets/12db8d56-8615-4391-b26d-d77324a82d17" />
+<img width="553" height="80" alt="image" src="https://github.com/user-attachments/assets/b1d04278-428f-48ae-b529-59bdd0fc049e" />
+<img width="841" height="317" alt="image" src="https://github.com/user-attachments/assets/c15c1c9b-0898-4a5e-9334-a612cc2fd33e" />
+<img width="338" height="168" alt="image" src="https://github.com/user-attachments/assets/d2344816-c89c-4cc2-961f-ca6574fa0b75" />
 
 
 
@@ -48,6 +54,10 @@
 6. В Program чтение выполняется при запуске программы, также предусмотрен отдельный пункт меню для повторной загрузки Excel. При наличии несохраненных изменений пользователь предупреждается об их возможной потере.
 
 ### Тестирование
+<img width="656" height="157" alt="image" src="https://github.com/user-attachments/assets/0a0b6b09-241c-4be0-a9f2-ae57dcae645c" />
+<img width="318" height="103" alt="image" src="https://github.com/user-attachments/assets/47a1c7c8-61ae-44c3-a3bd-208fa0ee8327" />
+<img width="397" height="529" alt="image" src="https://github.com/user-attachments/assets/0e299b1a-837e-493b-976f-f425d8cda0d5" />
+<img width="391" height="184" alt="image" src="https://github.com/user-attachments/assets/ffb0df73-3380-4dca-b832-1440d6685b07" />
 
 
 
@@ -61,6 +71,14 @@
 5. Пользователь может перейти на следующую или предыдущую страницу, ввести номер нужной страницы или изменить количество записей на странице (10, 20, 50 или 100). Недоступные действия не выводятся в меню. Если записей нет, выводится соответствующее сообщение. При просмотре данные в базе не изменяются.
 
 ### Тестирование
+<img width="534" height="548" alt="image" src="https://github.com/user-attachments/assets/9a626af0-ccf7-4cd6-a6d3-c81cd5c95437" />
+<img width="588" height="537" alt="image" src="https://github.com/user-attachments/assets/14115eb1-fe22-4ef5-84d9-90237523349d" />
+<img width="831" height="651" alt="image" src="https://github.com/user-attachments/assets/62261aaf-aec5-4f91-a8aa-1e34fd228634" />
+<img width="840" height="666" alt="image" src="https://github.com/user-attachments/assets/caffc2d5-24b2-4660-a44b-102de283209c" />
+<img width="835" height="571" alt="image" src="https://github.com/user-attachments/assets/27ff62a2-85f8-4b25-9096-254ff21c4ddb" />
+<img width="852" height="672" alt="image" src="https://github.com/user-attachments/assets/d7c97405-1e07-4af9-83f5-3849caf4d6d7" />
+<img width="705" height="704" alt="image" src="https://github.com/user-attachments/assets/fd959df8-df74-4c33-b98c-e3879ba52517" />
+<img width="688" height="476" alt="image" src="https://github.com/user-attachments/assets/25602d5f-cfe0-4817-b02a-817918f338d9" />
 
 
 
@@ -74,6 +92,9 @@
 5. В Program через SelectTable пользователь выбирает таблицу, затем в DeleteRecord вводит первичный ключ. Если ключ не существует или запись имеет зависимости, выводится сообщение и ввод повторяется. Перед удалением выводится информация о найденной записи и через ConfirmDelete запрашивается подтверждение. Пользователь может подтвердить удаление или отменить операцию.
 
 ### Тестирование
+<img width="531" height="605" alt="image" src="https://github.com/user-attachments/assets/55332107-b261-4929-a926-1d71d3cb2d91" />
+<img width="674" height="299" alt="image" src="https://github.com/user-attachments/assets/d5b88668-30d5-4c95-9608-9d71eda78369" />
+<img width="673" height="479" alt="image" src="https://github.com/user-attachments/assets/f0d39830-1b7f-41cb-a0fa-381caf4b5e40" />
 
 
 
@@ -89,7 +110,12 @@
 7. После заполнения всех полей создается объект через конструктор с параметрами. Через ConfirmAdd выводится информация о добавляемой записи и запрашивается подтверждение. При подтверждении вызывается соответствующий метод добавления в Database. Если запись успешно добавлена, поле _isChanged принимает значение true.
 
 ### Тестирование
-
+<img width="391" height="759" alt="image" src="https://github.com/user-attachments/assets/85e59208-ba1f-49d6-9235-a7a8de36ba53" />
+<img width="644" height="414" alt="image" src="https://github.com/user-attachments/assets/33f61650-8cb3-4fac-b995-02044c847622" />
+<img width="446" height="788" alt="image" src="https://github.com/user-attachments/assets/95980e35-e0d8-4b9a-8ed9-6bc2784c8c08" />
+<img width="426" height="799" alt="image" src="https://github.com/user-attachments/assets/4e9ed7ca-2e0d-4764-9e30-1b45996fcf0b" />
+<img width="483" height="808" alt="image" src="https://github.com/user-attachments/assets/684eecdc-2555-4f50-a0f8-615bdcc2ff3c" />
+<img width="574" height="424" alt="image" src="https://github.com/user-attachments/assets/70f5dab2-d655-47b2-920c-19dd1496f789" />
 
 
 ## 5. Реализация 4 запросов 
@@ -104,7 +130,10 @@
 3. В Program в методе ShowQuery1 пользователь вводит минимальную и максимальную цену через ReadMoney. При вводе максимальной цены нижней границей является минимальная цена, т.е. максимальная цена не может быть меньше минимальной. Затем вызывается GetProductsByPrice, результат выводится через ShowPages. Если подходящих товаров нет, выводится сообщение об отсутствии записей.
 
 ### Тестирование
-
+<img width="605" height="163" alt="image" src="https://github.com/user-attachments/assets/5a3f5766-cc18-4251-bf9a-d4d79383a343" />
+<img width="834" height="266" alt="image" src="https://github.com/user-attachments/assets/3632c75f-7494-4b2e-ad5c-beff5586a139" />
+<img width="402" height="109" alt="image" src="https://github.com/user-attachments/assets/f4109f62-a776-4b2a-b6d5-20da4db600b8" />
+<img width="300" height="92" alt="image" src="https://github.com/user-attachments/assets/6c3e6c54-fa89-43ce-83c3-9a639722cb78" />
 
 
 ## Запрос 2
@@ -118,6 +147,10 @@
 4. В Program в методе ShowQuery2 пользователь выбирает район через ReadDistrict. Список районов получается через GetDistricts, где через Select выбираются названия районов, через Distinct удаляются повторения, через OrderBy выполняется сортировка. После выбора района вызывается GetSalesQuantityByDistrict и выводится результат.
    
 ### Тестирование
+<img width="336" height="266" alt="image" src="https://github.com/user-attachments/assets/b9a10d8e-7150-4b60-89b0-4e749d4d14f7" />
+<img width="398" height="495" alt="image" src="https://github.com/user-attachments/assets/78c23656-6f30-4561-8b25-9377213a0919" />
+<img width="392" height="295" alt="image" src="https://github.com/user-attachments/assets/fb8f77a0-0018-441f-a8d9-708d14b8824c" />
+
 
 
 
@@ -133,7 +166,10 @@
 5. В Program в методе ShowQuery3 выводится актуальный список категорий, пользователь выбирает ID категории и вводит начальную и конечную даты. Если конечная дата раньше начальной, ввод повторяется. Затем вызывается GetSalesByCategoryAndPeriod. Если result.Count == 0, выводится сообщение "Продаж не было", иначе результат выводится через ShowPages.
 
 ### Тестирование
-
+<img width="532" height="605" alt="image" src="https://github.com/user-attachments/assets/850e8db8-e43d-42d9-8791-946017fab6ee" />
+<img width="351" height="107" alt="image" src="https://github.com/user-attachments/assets/1b1c7e8c-7374-4687-bb1c-647ed190d0b1" />
+<img width="530" height="549" alt="image" src="https://github.com/user-attachments/assets/0725f476-f9e0-4732-b192-ac5ad2f5f965" />
+<img width="600" height="311" alt="image" src="https://github.com/user-attachments/assets/e4cddd78-ec12-4a6f-bcf9-70120647a1b9" />
 
 
 ## Запрос 4
@@ -148,6 +184,8 @@
 5. В Program в методе ShowQuery4 пользователь выбирает район, вводит начальную и конечную даты с проверкой диапазона. Затем вызывается GetSalesRevenueByDistrict. Полученное значение выводится в рублях с двумя знаками после запятой через формат N2 с культурой 
 
 ### Тестирование
+<img width="523" height="321" alt="image" src="https://github.com/user-attachments/assets/48d9b7e7-caba-4033-b420-edd431110362" />
+<img width="493" height="331" alt="image" src="https://github.com/user-attachments/assets/6740e27d-72dd-4360-ac40-fa486d8c87dd" />
 
 
 
@@ -163,4 +201,5 @@
 7. В Program пользователь может сохранить данные через главное меню. При выходе из программы проверяется свойство IsChanged. Если имеются несохраненные изменения, пользователь может сохранить данные и выйти, выйти без сохранения или вернуться в главное меню.
 
 ### Тестирование
+<img width="362" height="102" alt="image" src="https://github.com/user-attachments/assets/1c70d63a-c1b3-4b2d-b811-0e3e11d9a865" />
 
