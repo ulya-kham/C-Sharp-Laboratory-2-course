@@ -14,6 +14,10 @@
 3. Через new MathOperation создаются три экземпляра делегата, каждый из которых связан с соответствующим методом Calculator. Через ShowResult выводятся выражения и результаты вызова делегатов. При переполнении выводится сообщение на русском языке, остальные операции продолжают выполняться.
 
 ### Тестирование
+<img width="437" height="287" alt="image" src="https://github.com/user-attachments/assets/fe829783-b42c-4b5b-92e6-edaafc3975fd" />
+<img width="323" height="207" alt="image" src="https://github.com/user-attachments/assets/93d90ab3-f851-4d54-9a5e-307203ba1dc7" />
+<img width="283" height="202" alt="image" src="https://github.com/user-attachments/assets/d46660b5-90e8-4930-8177-960784dc3133" />
+
 
 
 ## Задача 2
@@ -28,6 +32,10 @@
 3. Для каждой операции вызывается Calculate с передачей Calculator.Add, Calculator.Subtract или Calculator.Multiply. Вызовы находятся во вспомогательном методе, который запускается из Main через меню. Новые числа не заменяют сохраненные данные первой задачи.
 
 ### Тестирование
+<img width="328" height="156" alt="image" src="https://github.com/user-attachments/assets/71bccbf2-555a-411a-939f-e9af1649b42c" />
+<img width="275" height="158" alt="image" src="https://github.com/user-attachments/assets/b87f81f2-7d02-4920-90c0-3bd17bb0b2cb" />
+<img width="291" height="217" alt="image" src="https://github.com/user-attachments/assets/b6aeb0df-7796-4534-aabb-ee1eb524beed" />
+<img width="473" height="282" alt="image" src="https://github.com/user-attachments/assets/496609d0-87d4-4064-8d39-fb985cee4c62" />
 
 
 
@@ -45,6 +53,11 @@
 3. Если символы различаются, возвращается false, иначе индексы сдвигаются навстречу друг другу. Если все пары совпали, возвращается true. В методе Palindrome пользователь вводит строку и получает результат проверки.
 
 ### Тестирование
+<img width="353" height="156" alt="image" src="https://github.com/user-attachments/assets/1ec7b864-488d-4b37-b625-181d84fae19d" />
+<img width="335" height="158" alt="image" src="https://github.com/user-attachments/assets/57a1d03e-240b-4309-a539-b11b77bbce5d" />
+<img width="277" height="143" alt="image" src="https://github.com/user-attachments/assets/8ecabfcf-c7d2-4d60-a686-67702b416a66" />
+<img width="332" height="156" alt="image" src="https://github.com/user-attachments/assets/32bdcff9-3fc8-42ad-9ce4-6bdff0295745" />
+
 
 
 ## Задача 2
@@ -59,6 +72,13 @@
 3. Через FindAll создается список четных элементов, через ConvertAll и string.Join формируется выражение суммы. Отрицательные слагаемые выводятся в скобках. Сама сумма вычисляется через SumEven. Если четных элементов нет, выводится сообщение и сумма 0.
 
 ### Тестирование
+<img width="275" height="142" alt="image" src="https://github.com/user-attachments/assets/fee3c2a0-1737-446c-a4d9-ac1a399dc2f4" />
+<img width="401" height="272" alt="image" src="https://github.com/user-attachments/assets/38f64f8f-4e22-4e36-b1e6-a3271a1de771" />
+<img width="363" height="211" alt="image" src="https://github.com/user-attachments/assets/262bc5be-1d29-46f6-bbef-cf2cfd80b50d" />
+<img width="372" height="247" alt="image" src="https://github.com/user-attachments/assets/20876d6a-da66-43e9-9eca-bd4b6cad2b6c" />
+<img width="541" height="172" alt="image" src="https://github.com/user-attachments/assets/089d2f67-2a8f-4e63-b3ad-d4891de3ef25" />
+<img width="462" height="178" alt="image" src="https://github.com/user-attachments/assets/08026778-a919-4762-900b-5eb02baafb2b" />
+
 
 
 # Задание 3. Анонимные типы
@@ -75,6 +95,8 @@
 3. После создания Book через var info = new { book.Title, book.Author } создается объект анонимного типа, содержащий только название и автора. На экран выводятся его свойства, год издания в новый объект не входит.
 
 ### Тестирование
+<img width="396" height="177" alt="image" src="https://github.com/user-attachments/assets/73f8d68c-2e48-4006-a10b-1da8759ce590" />
+<img width="356" height="197" alt="image" src="https://github.com/user-attachments/assets/3e0a5e17-522b-420b-a676-113902312232" />
 
 
 
@@ -90,6 +112,8 @@
 3. Через foreach с var point выводятся свойства X и Y каждого объекта. var используется, т.к. у анонимного типа нет имени, которое можно указать в объявлении переменной.
 
 ### Тестирование
+<img width="318" height="255" alt="image" src="https://github.com/user-attachments/assets/63b16664-6ddb-4192-b165-658e5bf28831" />
+<img width="372" height="280" alt="image" src="https://github.com/user-attachments/assets/13760371-71af-4ed6-8f21-e2d9d7220b13" />
 
 
 
@@ -107,6 +131,7 @@
 3. В CatDemo пользователь вводит имя кота и количество мяуканий от 1 до 1000. Выводится строковое представление кота, отдельно вызываются Meow() и Meow(count). Созданный кот сохраняется в коллекции _animals для следующих задач.
 
 ### Тестирование
+<img width="440" height="326" alt="image" src="https://github.com/user-attachments/assets/642d6b3a-eee3-44b2-bf31-28e26a30fff8" />
 
 
 
@@ -122,6 +147,8 @@
 3. В Animals пользователь вводит количество котов (не меньше двух), количество рыб (не меньше одной) и их имена. Объекты добавляются в List<IMeowable>, который передается в MeowAll. После выполнения объекты сохраняются в _animals.
 
 ### Тестирование
+<img width="307" height="326" alt="image" src="https://github.com/user-attachments/assets/b8b3c3f2-b8e0-4dba-92d2-99d361a192b5" />
+<img width="290" height="357" alt="image" src="https://github.com/user-attachments/assets/3040ab0f-aeca-4a7d-8a90-1e4be6d5a39f" />
 
 
 
@@ -138,6 +165,10 @@
 4. После выполнения выводится Count каждого заместителя, отдельно подсчитывается сумма мяуканий котов, рыб и общее количество. Счетчики относятся к текущему выполнению задачи 4.3, а не к мяуканьям из предыдущих задач.
 
 ### Тестирование
+<img width="332" height="122" alt="image" src="https://github.com/user-attachments/assets/b754a6a4-f35e-4f99-b73a-1564e83b9dec" />
+<img width="452" height="648" alt="image" src="https://github.com/user-attachments/assets/5648810e-5d5b-4268-ac1a-89c6f75ea1db" />
+<img width="342" height="105" alt="image" src="https://github.com/user-attachments/assets/567e3e5d-9648-44b6-bc83-57cb6d4a596a" />
+<img width="398" height="421" alt="image" src="https://github.com/user-attachments/assets/a6da98ab-aafa-41ef-a797-7c4d5b737745" />
 
 
 # Задание 5. Дроби
@@ -155,6 +186,8 @@
 4. В Arithmetic пользователь вводит три дроби и целое число. Через ShowResult выводятся результаты всех перегрузок и выражения (f1 + f2) / f3 - 5. При делении на ноль или переполнении выводится сообщение на русском языке. В конце выводятся исходные дроби.
 
 ### Тестирование
+<img width="506" height="857" alt="image" src="https://github.com/user-attachments/assets/cf1117ee-18a1-4ce7-96e5-071e77629b1d" />
+<img width="338" height="801" alt="image" src="https://github.com/user-attachments/assets/2eb8faed-7ba3-49d3-9fbf-015183d74787" />
 
 
 
@@ -170,6 +203,9 @@
 3. В Compare пользователь вводит две дроби, вызывается Equals. На экран выводятся числители, знаменатели и результат сравнения.
 
 ### Тестирование
+<img width="312" height="372" alt="image" src="https://github.com/user-attachments/assets/c0c2d984-23df-454a-96f2-d46d1921ef71" />
+<img width="372" height="381" alt="image" src="https://github.com/user-attachments/assets/08e2bee0-2800-48f2-aac4-e0dca45af87d" />
+<img width="350" height="367" alt="image" src="https://github.com/user-attachments/assets/9578cf65-bd36-4782-8e1b-5a0be48536f5" />
 
 
 
@@ -185,6 +221,8 @@
 3. Пользователь вводит новые компоненты копии, которые устанавливаются через SetNumerator и SetDenominator. После изменения выводятся обе дроби, чтобы показать независимость копии от оригинала.
 
 ### Тестирование
+<img width="437" height="487" alt="image" src="https://github.com/user-attachments/assets/d0c41123-79a0-4576-9eb0-ab51ef29d30e" />
+<img width="417" height="452" alt="image" src="https://github.com/user-attachments/assets/4975b0bb-9010-44fc-9973-27f3e5b369ce" />
 
 
 ## Задача 4
@@ -201,5 +239,8 @@
 5. В методе Cache пользователь вводит дробь, затем демонстрируется первое и повторное получение значения, изменение числителя и знаменателя. Метод ShowCache через IsCached определяет, будет ли значение вычислено или получено из кэша.
 
 ### Тестирование
+<img width="415" height="343" alt="image" src="https://github.com/user-attachments/assets/84ccf984-9bb8-41a2-99b4-94bb25a21d4c" />
+<img width="436" height="327" alt="image" src="https://github.com/user-attachments/assets/fb620405-22d1-4cb4-8f69-c42ebb918c2d" />
+<img width="491" height="412" alt="image" src="https://github.com/user-attachments/assets/46e10b4a-2a1f-45a6-aa27-10986a942600" />
 
 
